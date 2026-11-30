@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.2.1](https://github.com/webhippie/website/compare/v2.2.0...v2.2.1) (2026-11-30)
+
+* **locks:** lock file maintenance ([#271](https://github.com/webhippie/website/issues/271)) ([5c9edce](https://github.com/webhippie/website/commit/5c9edce4991ffd8bce544c8204615f6521a5a262))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#270](https://github.com/webhippie/website/issues/270)) ([ac8d9ee](https://github.com/webhippie/website/commit/ac8d9eece40699e3633a1f224a3361731c0a7975))
+* **patch:** update dependency postcss to v8.5.34 ([#272](https://github.com/webhippie/website/issues/272)) ([040d74a](https://github.com/webhippie/website/commit/040d74a845976623db8e4585918a87f0be61dfc2))
+
 ## [2.2.0](https://github.com/webhippie/website/compare/v2.1.5...v2.2.0) (2026-11-23)
 
 * **locks:** lock file maintenance ([#269](https://github.com/webhippie/website/issues/269)) ([1caffdb](https://github.com/webhippie/website/commit/1caffdb32213ad647f9ecb8c5b8142f04fd050c5))
