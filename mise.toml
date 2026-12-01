@@ -3,6 +3,6 @@
 [tools]
 hugo = "0.171.0"
 node = "26"
-prek = "0.5.12"
+prek = "0.6.0"
 
 "github:sass/dart-sass" = "1.108.2"
