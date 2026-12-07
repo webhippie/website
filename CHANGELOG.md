@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.2](https://github.com/webhippie/website/compare/v2.2.1...v2.2.2) (2026-12-07)
+
+* **locks:** lock file maintenance ([#277](https://github.com/webhippie/website/issues/277)) ([c441c66](https://github.com/webhippie/website/commit/c441c66f9c13385b485c66ef8e707e92f540053b))
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#274](https://github.com/webhippie/website/issues/274)) ([2e19f5e](https://github.com/webhippie/website/commit/2e19f5e92b2cbefde4ee9c8a06163e006ee69ad7))
+* **mise:** update dependency hugo to v0.171.1 ([#276](https://github.com/webhippie/website/issues/276)) ([d94604f](https://github.com/webhippie/website/commit/d94604f67d909746e9ccf8e1b8b26462566cc80f))
+* **mise:** update dependency prek to v0.6.0 ([#275](https://github.com/webhippie/website/issues/275)) ([badc629](https://github.com/webhippie/website/commit/badc629e7b424768d8da33412b9b44d7013396c6))
+* **mise:** update dependency prek to v0.6.1 ([#279](https://github.com/webhippie/website/issues/279)) ([61db5e3](https://github.com/webhippie/website/commit/61db5e3a6ac35f6c341b13c4047e9b43ed51e6b4))
+* **patch:** update dependency autoprefixer to v10.7.1 ([#273](https://github.com/webhippie/website/issues/273)) ([fd7ab5c](https://github.com/webhippie/website/commit/fd7ab5cbed96fd08fd5847a2e739d94a9747a29e))
+
 ## [2.2.1](https://github.com/webhippie/website/compare/v2.2.0...v2.2.1) (2026-11-30)
 
 * **locks:** lock file maintenance ([#271](https://github.com/webhippie/website/issues/271)) ([5c9edce](https://github.com/webhippie/website/commit/5c9edce4991ffd8bce544c8204615f6521a5a262))
