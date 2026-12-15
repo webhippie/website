@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.2.3](https://github.com/webhippie/website/compare/v2.2.2...v2.2.3) (2026-12-15)
+
+* **locks:** lock file maintenance ([#284](https://github.com/webhippie/website/issues/284)) ([f2b963a](https://github.com/webhippie/website/commit/f2b963a4c40276a991e2d02677b7620426baa5da))
+
+### Dependencies
+
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#280](https://github.com/webhippie/website/issues/280)) ([db11647](https://github.com/webhippie/website/commit/db116478a09f4403ce7953c1eee019fa83f79918))
+* **mise:** update dependency hugo to v0.171.2 ([110693c](https://github.com/webhippie/website/commit/110693cc8a4f47523ea9f50315280dded91a0cb3))
+* **mise:** update dependency hugo to v0.172.0 ([#281](https://github.com/webhippie/website/issues/281)) ([082264b](https://github.com/webhippie/website/commit/082264b2f46a296788848f392ad9f5801f0603d1))
+* **mise:** update dependency hugo to v0.172.1 ([#282](https://github.com/webhippie/website/issues/282)) ([693aabf](https://github.com/webhippie/website/commit/693aabf5f3823b46ac34462359c2f75952990386))
+* **mise:** update dependency hugo to v0.172.2 ([#283](https://github.com/webhippie/website/issues/283)) ([0f375e9](https://github.com/webhippie/website/commit/0f375e9147344e52e0e20f29897913b7314e5e8b))
+* **mise:** update dependency hugo to v0.172.3 ([#285](https://github.com/webhippie/website/issues/285)) ([7a85bc5](https://github.com/webhippie/website/commit/7a85bc51bef209aa5309cca694524104e59c57aa))
+* **patch:** update dependency postcss to v8.5.35 ([#286](https://github.com/webhippie/website/issues/286)) ([a51b055](https://github.com/webhippie/website/commit/a51b055726f27536fcb68d7b4bbf2ee3e06992f2))
+
 ## [2.2.2](https://github.com/webhippie/website/compare/v2.2.1...v2.2.2) (2026-12-07)
 
 * **locks:** lock file maintenance ([#277](https://github.com/webhippie/website/issues/277)) ([c441c66](https://github.com/webhippie/website/commit/c441c66f9c13385b485c66ef8e707e92f540053b))
