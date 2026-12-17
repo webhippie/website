@@ -1,0 +1,17 @@
+---
+import "../styles.css";
+const { title = "Webhippie United" } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/hipone.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+  </head>
+  <body class="min-h-screen bg-[#222] text-[#f29b1b] antialiased">
+    <slot />
+  </body>
+</html>

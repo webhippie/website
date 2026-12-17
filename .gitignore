@@ -1,7 +1,6 @@
 mise.local.toml
 
 node_modules/
-public/
-resources/
+dist/
 
-.hugo_build.lock
+.astro/

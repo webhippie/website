@@ -24,12 +24,12 @@ mise install
 
 ## Development
 
-To generate the website and serve it on [localhost:1313](http://localhost:1313)
+To generate the website and serve it on [localhost:4321](http://localhost:1313)
 just execute this command and stop it with `Ctrl+C`:
 
 ```console
-npm install --ci
-hugo server
+npm ci
+npm run dev
 ```
 
 When you are done with your changes just create a pull request, after merging
@@ -76,7 +76,7 @@ fine it will also create automatically a new release at least once a week.
 
 ## Authors
 
--   [Thomas Boerger](https://github.com/tboerger)
+- [Thomas Boerger](https://github.com/tboerger)
 
 ## License
 
