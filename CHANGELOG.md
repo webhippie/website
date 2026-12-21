@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.3.0](https://github.com/webhippie/website/compare/v2.2.3...v2.3.0) (2026-12-21)
+
+### Features
+
+* replaced hugo with astro website ([9e49a93](https://github.com/webhippie/website/commit/9e49a93b659911ba2bdb3e95a12f469efec62225))
+
+### Bugfixes
+
+* **deps:** override css-what to 8.1.0 to resolve advisories ([e9421ee](https://github.com/webhippie/website/commit/e9421ee4f0f8df3e6902c888dbf2c9733657e4f7))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#292](https://github.com/webhippie/website/issues/292)) ([0d45c69](https://github.com/webhippie/website/commit/0d45c691dbab0abaa8ba633e37355f701aff7bfb))
+* **patch:** update dependency astro to v7.5.2 ([#291](https://github.com/webhippie/website/issues/291)) ([0f5befc](https://github.com/webhippie/website/commit/0f5befca211441ab6bf8a2d828f06a218037a3f0))
+* **patch:** update dependency prettier to v3.10.3 ([#288](https://github.com/webhippie/website/issues/288)) ([b782725](https://github.com/webhippie/website/commit/b78272579dd976ba1557ba91fe1c41770277ec4a))
+
 ## [2.2.3](https://github.com/webhippie/website/compare/v2.2.2...v2.2.3) (2026-12-15)
 
 * **locks:** lock file maintenance ([#284](https://github.com/webhippie/website/issues/284)) ([f2b963a](https://github.com/webhippie/website/commit/f2b963a4c40276a991e2d02677b7620426baa5da))
