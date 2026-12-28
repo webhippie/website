@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.1](https://github.com/webhippie/website/compare/v2.3.0...v2.3.1) (2026-12-28)
+
+### Dependencies
+
+* **patch:** update dependency astro to v7.5.3 ([#293](https://github.com/webhippie/website/issues/293)) ([b827c0b](https://github.com/webhippie/website/commit/b827c0bf39155ee0c165389de245e8339a7a8514))
+
 ## [2.3.0](https://github.com/webhippie/website/compare/v2.2.3...v2.3.0) (2026-12-21)
 
 ### Features
